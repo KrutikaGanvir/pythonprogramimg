@@ -265,8 +265,43 @@ print("Count of 10 =", numbers.count(10))
 print("Index of 30 =", numbers.index(30))
 
 
+🔸Tuple Packing
+
+
+1. Meaning of Tuple Packing
+
+Tuple packing is the process of storing multiple values or elements into a single tuple variable.
+
+Python automatically creates a tupple when  multiple values are assigned to a variable , separated by commas.
+
+Example 1: Simple Tuple Packing
+
+
+
+student = "Rahul", 20, 85.5
+
+print(student)
+
+Explanation:
+- "Rahul" is a string.
+- 20 is an integer.
+- 85.5 is a float.
+- All three values are packed into one tuple called student.
+
+
+
+2. Tuple Packing with Parentheses
+
+numbers = (10, 20, 30, 40)
+
+print(numbers)
+
+Here, multiple values are stored together in one tuple.
+
 
 '''
+
+
 
 
 
