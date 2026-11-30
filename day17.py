@@ -299,7 +299,38 @@ print(numbers)
 Here, multiple values are stored together in one tuple.
 
 
+1.Tuple Unpacking
+
+Tuple unpacking is the  Process of assigning the elements of a tuple to multiple variable in a single statement.
+
+In simple words, it seperate the values of a tuple into individual variable.
+
+2. Example: Simple Tuple Unpacking
+
+student = ("Rahul", 20, 85.5)
+
+name, age, marks = student
+
+print(name)
+print(age)
+print(marks)
+
+3.Tuple Unpacking Without Parentheses
+
+Python  also allows unpacking without brackets.
+
+
+
+numbers = 10, 20, 30
+
+a, b, c = numbers
+
+print(a)
+print(b)
+print(c)
 '''
+
+
 
 
 
