@@ -328,12 +328,34 @@ a, b, c = numbers
 print(a)
 print(b)
 print(c)
+
+
+
+
+4. Swapping Two Variables Using Tuple Unpacking
+
+
+Tuple unpacking can be used to swap the values of two variables without using a temporary variable.
+
+
+
+a = 10
+b  = 20
+
+a,b = b,a
+
+print("a =", a)
+print("b =", b)
+
+
+. Unpacking Using the Asterisk (*) Operator
+
+The * operator can be used to unpack all remaining elements of a tuple into a list.
 '''
+numbers = (10, 20, 30, 40, 50)
 
+a, *b, rest = numbers
 
-
-
-
-
-
-
+print("a =", a)
+print("b =", b)
+print("rest =", rest)
