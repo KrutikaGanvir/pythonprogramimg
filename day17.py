@@ -348,10 +348,10 @@ print("a =", a)
 print("b =", b)
 
 
-. Unpacking Using the Asterisk (*) Operator
+5. Unpacking Using the Asterisk (*) Operator
 
 The * operator can be used to unpack all remaining elements of a tuple into a list.
-'''
+
 numbers = (10, 20, 30, 40, 50)
 
 a, *b, rest = numbers
@@ -359,3 +359,18 @@ a, *b, rest = numbers
 print("a =", a)
 print("b =", b)
 print("rest =", rest)
+
+6. Important Rule of Tuple Unpacking
+
+    The number of variables must match the number of tuple element when the * operator is not used.
+
+    
+Correct example:   
+  a, b, c = (10, 20, 30)  
+
+  
+Incorrect example:
+
+  a, b = (10, 20, 30)
+
+'''
